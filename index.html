@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Debo — Creative Interior Design Studio</title>
+  <meta name="description" content="Debo — a creative interior design studio. Explore work, trending projects and get in touch.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader">
+    <svg version="1.1" width="34px" height="40px" viewBox="0 0 24 30" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="10" width="4" height="10" fill="#ff565b" opacity="0.2">
+        <animate attributeName="opacity" values="0.2;1;.2" begin="0s" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="10;20;10" begin="0s" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="10;5;10" begin="0s" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="8" y="10" width="4" height="10" fill="#ff565b" opacity="0.2">
+        <animate attributeName="opacity" values="0.2;1;.2" begin="0.15s" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="10;20;10" begin="0.15s" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="10;5;10" begin="0.15s" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="16" y="10" width="4" height="10" fill="#ff565b" opacity="0.2">
+        <animate attributeName="opacity" values="0.2;1;.2" begin="0.3s" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="height" values="10;20;10" begin="0.3s" dur="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="10;5;10" begin="0.3s" dur="0.8s" repeatCount="indefinite"/>
+      </rect>
+    </svg>
+  </div>
+
+  <!-- Header -->
+  <header id="top">
+    <div class="container">
+      <nav class="navbar">
+        <a class="navbar-brand" href="index.html">Deb<span>o</span></a>
+        <button class="navbar-toggler" aria-label="Toggle navigation" aria-expanded="false"><span></span></button>
+        <ul class="nav-links">
+          <li><a class="active" href="index.html">Homepage</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="explore.html">Explore Work</a></li>
+          <li><a href="trending.html">Trending</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <div class="main-banner change-name">
+    <div class="container">
+      <div class="header-text">
+        <h6>We Provide Everything</h6>
+        <h2><em>Debo</em> Interior Designer</h2>
+        <div class="white-button"><a href="explore.html">Discover More</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search -->
+  <div class="search-form">
+    <div class="container">
+      <div class="inner reveal">
+        <form id="search-form" role="search" action="#">
+          <div class="row">
+            <div class="col-3">
+              <fieldset>
+                <label class="form-label" for="searchTitle">Search Work by Title</label>
+                <input type="text" id="searchTitle" name="searchTitle" class="searchText" placeholder="Type any work title...">
+              </fieldset>
+            </div>
+            <div class="col-3">
+              <fieldset>
+                <label class="form-label" for="chooseCategory">Choose Category</label>
+                <select name="Category" id="chooseCategory">
+                  <option selected>Choose category</option>
+                  <option value="Interior Design">Interior Design</option>
+                  <option value="Exterior Design">Exterior Design</option>
+                  <option value="New Ideas">New Ideas</option>
+                  <option value="Trendy Design">Trendy Design</option>
+                </select>
+              </fieldset>
+            </div>
+            <div class="col-3">
+              <fieldset>
+                <label class="form-label" for="choosePrice">Price Range</label>
+                <select name="Price" id="choosePrice">
+                  <option selected>Choose price</option>
+                  <option value="$100 - $250">$100 - $250</option>
+                  <option value="$250 - $500">$250 - $500</option>
+                  <option value="$500 - $1000">$500 - $1000</option>
+                  <option value="$1000+">$1000+</option>
+                </select>
+              </fieldset>
+            </div>
+            <div class="col-3">
+              <fieldset>
+                <label class="form-label" for="choosePlan">Pick a Plan</label>
+                <select name="Plan" id="choosePlan">
+                  <option selected>Choose plan</option>
+                  <option value="Standard">Standard</option>
+                  <option value="Professional">Professional</option>
+                  <option value="Golden">Golden</option>
+                  <option value="Premium">Premium</option>
+                </select>
+              </fieldset>
+            </div>
+            <div class="col-12">
+              <fieldset><button type="submit" class="main-button">Search Now</button></fieldset>
+            </div>
+          </div>
+        </form>
+        <div class="search-results" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Explore work -->
+  <section class="explore-work" id="explore">
+    <div class="container expanded">
+      <div class="row">
+        <div class="col-12">
+          <div class="section-heading reveal">
+            <h2>Explore Some Of Our Latest<br><em>Interior Design Work</em>.</h2>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="left-image reveal"><img src="assets/images/explore-work-left-image.jpg" alt="Interior Design Work"></div>
+        </div>
+        <div class="col-6">
+          <div class="right-content reveal">
+            <ul>
+              <li>
+                <h4>Interior Design</h4>
+                <ul class="info">
+                  <li>
+                    <span class="float-start">📅 January 22, 2022</span>
+                    <h6><a href="explore.html">The Waterfront Cafe and Restaurant →</a></h6>
+                  </li>
+                  <li>
+                    <span class="float-start">📍 Florida, USA</span>
+                    <em>A signature project crafted by the Debo studio from the ground up.</em>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <h4>Building &amp; Developing</h4>
+                <ul class="info">
+                  <li>
+                    <span class="float-start">📅 January 20, 2022</span>
+                    <h6><a href="explore.html">Home Land Port Canaveral Suites →</a></h6>
+                  </li>
+                  <li>
+                    <span class="float-start">📍 Miami Beach, Florida, USA</span>
+                    <em>Built with a hand-written responsive grid and fully working components.</em>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <h4>Giving Your Brand Power</h4>
+                <ul class="info">
+                  <li>
+                    <span class="float-start">📅 January 18, 2022</span>
+                    <h6><a href="explore.html">Hallandale Beach Motel Design →</a></h6>
+                  </li>
+                  <li>
+                    <span class="float-start">📍 North City Beach Park</span>
+                    <em>Every interactive feature is implemented in vanilla JavaScript.</em>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <h4>Boost Up Your Style</h4>
+                <ul class="info">
+                  <li>
+                    <span class="float-start">📅 January 16, 2022</span>
+                    <h6><a href="explore.html">Interior for Marina Beach Resort →</a></h6>
+                  </li>
+                  <li>
+                    <span class="float-start">📍 Sunny Isles Beach, FL 33160</span>
+                    <em>Forms validate input and confirm submission with on-screen feedback.</em>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's trending -->
+  <section class="whats-trending">
+    <div class="container expanded">
+      <div class="row">
+        <div class="col-6 align-center">
+          <div class="section-heading reveal"><h2>Check Out Whats Trending In<br><em>Our Interior Work</em>.</h2></div>
+          <div class="left-content reveal">
+            <p>Discover the most popular interior concepts from our studio — modern, minimal and timeless designs that turn everyday rooms into beautiful living spaces.</p>
+            <div class="primary-button"><a href="trending.html">Discover More</a></div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="right-image reveal">
+            <div class="thumb">
+              <div class="hover-effect">
+                <div class="inner-content">
+                  <h4><a href="explore.html">Modernized Interior</a></h4>
+                  <span>Guest Room Decoration</span>
+                </div>
+              </div>
+              <img src="assets/images/whats-trending-item-image.jpg" alt="Modernized Interior">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact-us" id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="col-6 left-form">
+          <form id="contact" action="" method="post" novalidate>
+            <div class="row">
+              <div class="col-12"><div class="section-heading"><h2>Don't be Hesitated<br><em>Talk to us</em> now!</h2></div></div>
+              <div class="col-6"><input name="name" type="text" id="name" placeholder="First Name*" required></div>
+              <div class="col-6"><input name="last-name" type="text" id="last-name" placeholder="Last Name*" required></div>
+              <div class="col-6"><input name="email" type="text" id="email" placeholder="Your Email" required></div>
+              <div class="col-6"><input name="subject" type="text" id="subject" placeholder="Subject*" required></div>
+              <div class="col-12"><textarea name="message" id="message" placeholder="Message" required></textarea></div>
+              <div class="col-12"><button type="submit" class="main-button">Send Message</button></div>
+            </div>
+          </form>
+        </div>
+        <div class="col-6 right-map">
+          <div id="map">
+            <iframe title="Our location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12469.776493332698!2d-80.14036379941481!3d25.907788681148624!2m3!1f357.26927939317244!2f20.870722720054623!3f0!3m2!1i1024!2i768!4f35!3m3!1m2!1s0x88d9add4b4ac788f%3A0xe77469d09480fcdb!2sSunny%20Isles%20Beach!5e1!3m2!1sen!2sth!4v1642869952544!5m2!1sen!2sth" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer placeholder, injected by partial below -->
+  <div data-footer></div>
+
+  <script src="assets/js/footer.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
